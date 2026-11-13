@@ -1,0 +1,4 @@
+{
+  "flows": [{"id": "tiny_quantum", "quantum": 1}],
+  "packets": [{"id": "huge", "flow": "tiny_quantum", "arrival": 0, "size": 1000000000}]
+}

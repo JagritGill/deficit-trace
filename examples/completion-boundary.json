@@ -1,0 +1,8 @@
+{
+  "flows": [{"id": "A", "quantum": 3}, {"id": "B", "quantum": 2}],
+  "packets": [
+    {"id": "a1", "flow": "A", "arrival": 0, "size": 2},
+    {"id": "b1", "flow": "B", "arrival": 1, "size": 2},
+    {"id": "a2", "flow": "A", "arrival": 2, "size": 1}
+  ]
+}

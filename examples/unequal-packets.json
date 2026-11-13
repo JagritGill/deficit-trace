@@ -1,0 +1,11 @@
+{
+  "flows": [{"id": "small", "quantum": 3}, {"id": "large", "quantum": 3}],
+  "packets": [
+    {"id": "s1", "flow": "small", "arrival": 0, "size": 1},
+    {"id": "l1", "flow": "large", "arrival": 0, "size": 3},
+    {"id": "s2", "flow": "small", "arrival": 0, "size": 1},
+    {"id": "l2", "flow": "large", "arrival": 0, "size": 3},
+    {"id": "s3", "flow": "small", "arrival": 0, "size": 1},
+    {"id": "l3", "flow": "large", "arrival": 0, "size": 3}
+  ]
+}
